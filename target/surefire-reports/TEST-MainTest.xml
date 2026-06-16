@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="MainTest" time="0.972" tests="5" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="MainTest" time="1.343" tests="5" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="26"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="TR"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Users\nofal\.jdks\openjdk-26\bin"/>
-    <property name="sun.java.command" value="C:\Users\nofal\AppData\Local\Temp\surefire9724265462117754461\surefirebooter1536436686136568341.jar C:\Users\nofal\AppData\Local\Temp\surefire9724265462117754461 2026-05-23T23-18-26_949-jvmRun1 surefire10702401026121335356tmp surefire_08199688991914209700tmp"/>
+    <property name="sun.java.command" value="C:\Users\nofal\AppData\Local\Temp\surefire3831804177854093827\surefirebooter3464328252046413533.jar C:\Users\nofal\AppData\Local\Temp\surefire3831804177854093827 2026-05-29T23-19-39_868-jvmRun1 surefire2686417919695569748tmp surefire_09993555008923903103tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\nofal\OneDrive\Masaüstü\WorkinTech GitHub Projeleri\Sprint15_3\FSWEB-S15D3-Maven-\target\test-classes;C:\Users\nofal\OneDrive\Masaüstü\WorkinTech GitHub Projeleri\Sprint15_3\FSWEB-S15D3-Maven-\target\classes;C:\Users\nofal\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.2\junit-jupiter-engine-5.9.2.jar;C:\Users\nofal\.m2\repository\org\junit\platform\junit-platform-engine\1.9.2\junit-platform-engine-1.9.2.jar;C:\Users\nofal\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\nofal\.m2\repository\org\junit\platform\junit-platform-commons\1.9.2\junit-platform-commons-1.9.2.jar;C:\Users\nofal\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.2\junit-jupiter-api-5.9.2.jar;C:\Users\nofal\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\nofal\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\nofal\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\nofal\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\nofal\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\nofal\.m2\repository\org\json\json\20240205\json-20240205.jar;C:\Users\nofal\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\nofal\AppData\Local\Temp\surefire9724265462117754461\surefirebooter1536436686136568341.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\nofal\AppData\Local\Temp\surefire3831804177854093827\surefirebooter3464328252046413533.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="26+35-2893"/>
@@ -64,9 +64,9 @@
     <property name="maven.repo.local" value="C:\Users\nofal\.m2\repository"/>
     <property name="java.class.version" value="70.0"/>
   </properties>
-  <testcase name="testCalculateWordMethod" classname="MainTest" time="0.027"/>
-  <testcase name="testTaskAccessModifiers" classname="MainTest" time="0"/>
-  <testcase name="testRemoveMethod" classname="MainTest" time="0.001"/>
-  <testcase name="testFindUniquesMethod" classname="MainTest" time="0"/>
-  <testcase name="testFindDuplicatesMethod" classname="MainTest" time="0"/>
+  <testcase name="testCalculateWordMethod" classname="MainTest" time="0.028"/>
+  <testcase name="testTaskAccessModifiers" classname="MainTest" time="0.001"/>
+  <testcase name="testRemoveMethod" classname="MainTest" time="0.002"/>
+  <testcase name="testFindUniquesMethod" classname="MainTest" time="0.001"/>
+  <testcase name="testFindDuplicatesMethod" classname="MainTest" time="0.001"/>
 </testsuite>
